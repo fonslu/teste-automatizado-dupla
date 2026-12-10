@@ -1,0 +1,135 @@
+{
+  "title": "TA-01 Login valido - problem_user",
+  "steps": [
+    {
+      "type": "setViewport",
+      "width": 981,
+      "height": 781,
+      "deviceScaleFactor": 1,
+      "isMobile": false,
+      "hasTouch": false,
+      "isLandscape": false
+    },
+    {
+      "type": "navigate",
+      "url": "https://www.saucedemo.com/",
+      "assertedEvents": [
+        {
+          "type": "navigation",
+          "url": "https://www.saucedemo.com/",
+          "title": "Swag Labs"
+        }
+      ]
+    },
+    {
+      "type": "click",
+      "target": "main",
+      "selectors": [
+        [
+          "aria/Username"
+        ],
+        [
+          "[data-test='username']"
+        ],
+        [
+          "xpath///*[@data-test=\"username\"]"
+        ],
+        [
+          "pierce/[data-test='username']"
+        ]
+      ],
+      "offsetY": 19.199996948242188,
+      "offsetX": 145.21249389648438
+    },
+    {
+      "type": "change",
+      "value": "problem_user",
+      "selectors": [
+        [
+          "aria/Username"
+        ],
+        [
+          "[data-test='username']"
+        ],
+        [
+          "xpath///*[@data-test=\"username\"]"
+        ],
+        [
+          "pierce/[data-test='username']"
+        ]
+      ],
+      "target": "main"
+    },
+    {
+      "type": "click",
+      "target": "main",
+      "selectors": [
+        [
+          "aria/Password"
+        ],
+        [
+          "[data-test='password']"
+        ],
+        [
+          "xpath///*[@data-test=\"password\"]"
+        ],
+        [
+          "pierce/[data-test='password']"
+        ]
+      ],
+      "offsetY": 18.800003051757812,
+      "offsetX": 145.21249389648438
+    },
+    {
+      "type": "change",
+      "value": "secret_sauce",
+      "selectors": [
+        [
+          "aria/Password"
+        ],
+        [
+          "[data-test='password']"
+        ],
+        [
+          "xpath///*[@data-test=\"password\"]"
+        ],
+        [
+          "pierce/[data-test='password']"
+        ]
+      ],
+      "target": "main"
+    },
+    {
+      "type": "click",
+      "target": "main",
+      "selectors": [
+        [
+          "aria/Login[role=\"button\"]"
+        ],
+        [
+          "[data-test='login-button']"
+        ],
+        [
+          "xpath///*[@data-test=\"login-button\"]"
+        ],
+        [
+          "pierce/[data-test='login-button']"
+        ],
+        [
+          "text/Login"
+        ]
+      ],
+      "offsetY": 24.399993896484375,
+      "offsetX": 145.21249389648438
+    },
+    {
+      "type": "waitForElement",
+      "selectors": [
+        "[data-test='title']"
+      ],
+      "properties": {
+        "innerText": "Products"
+      }
+    }
+  ]
+}
